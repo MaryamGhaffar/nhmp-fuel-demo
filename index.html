@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NHMP Fuel Accountability System</title>
+<meta name="claude:search" content="Offline demonstration of the NHMP fuel accountability register for police vehicles. Officers record fillings with photographs; supervisors verify entries, see exceptions, GPS tracker, fuel-tank sensor and pattern checks, and issue monthly reports. Dashboard and phone-app simulator with sample data.">
+<link rel="stylesheet" href="static/css/app.css">
+</head>
+<body>
+<div id="training-banner" class="banner hidden">TRAINING ENVIRONMENT - NOT PRODUCTION DATA</div>
+<div id="login" class="hidden"></div>
+<div id="app" class="hidden">
+  <aside id="sidebar">
+    <div class="brand"><b>NHMP Fuel Accountability</b><small>Command Portal - demo</small></div>
+    <nav id="nav"></nav>
+    <div class="foot" id="foot"></div>
+  </aside>
+  <main id="main">
+    <header class="top">
+      <button class="btn sec sm" id="menu-btn" aria-label="Menu">☰</button>
+      <h1 id="title"></h1>
+      <a class="btn sec sm" href="#/notifications" id="bell">Alerts</a>
+      <div class="who" id="who"></div>
+      <button class="btn sec sm" id="logout">Sign out</button>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+<div id="modal" class="hidden"><div class="box"><div class="hd"><h2 id="modal-title"></h2>
+  <button class="btn sec sm" onclick="UI.closeModal()">Close</button></div><div class="bd" id="modal-body"></div></div></div>
+<div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.29.5/full/pyodide.js"></script>
+<script>window.NHMP_BUILD = {"engine": "https://cdn.jsdelivr.net/pyodide/v0.29.5/full/", "packages": ["fastapi", "pillow", "sqlite3", "hashlib"], "extraWheels": [], "dataFile": null};</script>
+<script src="static/js/bridge.js"></script>
+<script src="static/js/api.js"></script>
+<script src="static/js/ui.js"></script>
+<script src="static/js/views/login.js"></script>
+<script src="static/js/views/dashboard.js"></script>
+<script src="static/js/views/entries.js"></script>
+<script src="static/js/views/verification.js"></script>
+<script src="static/js/views/accountability.js"></script>
+<script src="static/js/views/mobile.js"></script>
+<script src="static/js/views/fleet.js"></script>
+<script src="static/js/views/reports.js"></script>
+<script src="static/js/views/admin.js"></script>
+<script src="static/js/app.js"></script>
+</body>
+</html>
