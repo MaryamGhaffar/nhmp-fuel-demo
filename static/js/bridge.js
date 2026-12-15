@@ -4,7 +4,7 @@
 window.NHMP_OFFLINE = true;
 const Bridge = (() => {
   const realFetch = window.fetch.bind(window);
-  const DB_PATH = "/data/demo.db", KEY = "nhmp-fuel-demo-db-v1";
+  const DB_PATH = "/data/demo.db", KEY = "nhmp-fuel-demo-db-v2";
   const abs = (p) => new URL(p, location.href).href;
   const BUILD = window.NHMP_BUILD;
   let handle = null, py = null, saveTimer = null, resolveReady, failReady;
